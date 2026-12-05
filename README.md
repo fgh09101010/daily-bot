@@ -1,7 +1,7 @@
-# 🌅 Daily Digest for 2026-12-04
+# 🌅 Daily Digest for 2026-12-05
 
 ## 🌤️ 今日天氣小語
-📍 Taipei 天氣：Weather: Cloudy , Temp: +75°F, Wind: ←4mph, Humidity: 78%
+📍 Taipei 天氣：Weather: Partly Cloudy , Temp: +81°F, Wind: ↘4mph, Humidity: 60%
 > 「401 Client Error: Unauthorized for url: https://free.v36.cm/v1/chat/completions」
 
 ## 💬 人生建議
