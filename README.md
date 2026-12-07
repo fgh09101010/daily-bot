@@ -1,7 +1,7 @@
-# 🌅 Daily Digest for 2026-12-06
+# 🌅 Daily Digest for 2026-12-07
 
 ## 🌤️ 今日天氣小語
-📍 Taipei 天氣：Weather: Patchy rain nearby, Temp: +83°F, Wind: ↘3mph, Humidity: 60%
+📍 Taipei 天氣：Weather: Overcast , Temp: +84°F, Wind: ↘2mph, Humidity: 63%
 > 「401 Client Error: Unauthorized for url: https://free.v36.cm/v1/chat/completions」
 
 ## 💬 人生建議
@@ -13,7 +13,7 @@
 💱 無法取得美元匯率。
 
 🔥 GitHub Trending 今日熱門：
-- [Infisical/infisical](https://github.com/Infisical/infisical): Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
-- [jundot/omlx](https://github.com/jundot/omlx): LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
-- [unslothai/unsloth](https://github.com/unslothai/unsloth): Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+- [Niko1221/Strata](https://github.com/Niko1221/Strata): Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+- [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin): Bitcoin Core integration/staging tree
+- [andrewyng/openworker](https://github.com/andrewyng/openworker): 無描述
 
