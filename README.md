@@ -1,7 +1,7 @@
-# 🌅 Daily Digest for 2026-12-18
+# 🌅 Daily Digest for 2026-12-19
 
 ## 🌤️ 今日天氣小語
-📍 Taipei 天氣：Weather: Partly Cloudy , Temp: +75°F, Wind: ←8mph, Humidity: 78%
+📍 Taipei 天氣：Weather: Patchy rain nearby, Temp: +69°F, Wind: ↙8mph, Humidity: 85%
 > 「401 Client Error: Unauthorized for url: https://free.v36.cm/v1/chat/completions」
 
 ## 💬 人生建議
@@ -13,7 +13,7 @@
 💱 無法取得美元匯率。
 
 🔥 GitHub Trending 今日熱門：
-- [openai/plugins](https://github.com/openai/plugins): OpenAI Plugins
 - [mattpocock/skills](https://github.com/mattpocock/skills): Skills for Real Engineers. Straight from my .agents directory.
-- [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice): from vibe coding to agentic engineering - practice makes claude perfect
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic): Cinematic launch films and motion design from code, directed by your coding agent.
+- [openai/plugins](https://github.com/openai/plugins): OpenAI Plugins
 
